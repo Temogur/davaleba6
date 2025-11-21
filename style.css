@@ -143,16 +143,15 @@ main .why .content_C nav ul li span {
 }
 main .rooms {
   width: 100vw;
-  height: 200vh;
+  height: 150vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
   gap: 60px;
   background-color: rgba(8, 8, 8, 0.137);
 }
 main .rooms .Services {
-  font-size: 36px;
+  font-size: 24px;
 }
 main .rooms .all button {
   padding: 12px 24px;
@@ -160,13 +159,76 @@ main .rooms .all button {
   border: none;
   color: white;
 }
-main .rooms {
-  display: flex;
-  flex-direction: row;
-  gap: 40px;
-}
+
 main .rooms .content_D {
   display: flex;
   flex-direction: row;
   gap: 20px;
+}
+main .rooms .content_D .img_c img {
+  width: 450px;
+  height: 600px;
+  background-color: white;
+  object-fit: cover;
+  z-index: 1;
+}
+
+main .rooms .content_D .img_d img {
+  width: 450px;
+  height: 600px;
+  background-color: white;
+  object-fit: cover;
+  z-index: 1;
+}
+main .rooms .content_D .img_e img {
+  width: 450px;
+  height: 600px;
+  background-color: white;
+  object-fit: cover;
+  z-index: 1;
+}
+main .rooms .content_D .img_c h2 {
+  color: white;
+  z-index: 2;
+}
+main .rooms .content_D .img_d h2 {
+  color: white;
+  z-index: 2;
+}
+main .rooms .content_D .img_e h2 {
+  color: white;
+  z-index: 2;
+}
+main .Satisfied {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+main .Satisfied .content_E {
+  display: flex;
+  flex-direction: row;
+  gap: 90px;
+  align-items: center;
+  justify-content: space-evenly;
+  text-align: center;
+}
+main .Satisfied .content_E .dave h1,
+main .Satisfied .content_E .amelia h1,
+main .Satisfied .content_E .kenny h1 {
+  font-size: 72px;
+}
+main .Satisfied .content_E .dave p,
+main .Satisfied .content_E .amelia p,
+main .Satisfied .content_E .kenny p {
+  font-weight: 100;
+  font-size: 18px;
+}
+main .Satisfied .content_E .dave span,
+main .Satisfied .content_E .amelia span,
+main .Satisfied .content_E .kenny span {
+  font-size: 24px;
+  color: chocolate;
 }
