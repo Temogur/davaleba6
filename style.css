@@ -41,8 +41,8 @@ main .Exceptional {
   position: relative;
 }
 
-main .Exceptional .img img {
-  padding-left: 90px;
+main .Exceptional .img_A img {
+  padding-left: 80px;
   width: 90%;
   height: 90%;
   object-fit: cover;
