@@ -1,5 +1,6 @@
 body {
   margin: 0;
+  background-color: rgb(229, 229, 229);
 }
 
 header {
@@ -31,9 +32,9 @@ header .navigator nav ul {
   gap: 12px;
 }
 main {
-  background-color: rgb(229, 229, 229);
   display: flex;
   margin: 0;
+  flex-direction: column;
 }
 main .Exceptional {
   width: 100vw;
@@ -75,4 +76,97 @@ main .Exceptional .content button {
   background-color: rgb(255, 255, 255);
   border: none;
   color: black;
+}
+main .leading {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  padding: 80px;
+  box-sizing: border-box;
+}
+main .leading .img_B img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+main .leading .content_B {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+}
+main .leading .content_B button {
+  padding: 12px 24px;
+  background-color: black;
+  border: none;
+  color: white;
+}
+main .leading .content_B h1 {
+  font-size: 50px;
+}
+main .why {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 100px;
+}
+main .why .Choose {
+  font-size: 24px;
+}
+
+main .why .content_C nav ul {
+  display: flex;
+  flex-direction: row;
+  gap: 70px;
+  align-items: center;
+  justify-content: center;
+  align-items: flex-start;
+}
+main .why .content_C nav ul li {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  text-align: center;
+  font-size: 24px;
+  color: chocolate;
+  font-weight: 800;
+}
+main .why .content_C nav ul li span {
+  color: black;
+  font-weight: 100;
+}
+main .rooms {
+  width: 100vw;
+  height: 200vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  background-color: rgba(8, 8, 8, 0.137);
+}
+main .rooms .Services {
+  font-size: 36px;
+}
+main .rooms .all button {
+  padding: 12px 24px;
+  background-color: black;
+  border: none;
+  color: white;
+}
+main .rooms {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+main .rooms .content_D {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
 }
